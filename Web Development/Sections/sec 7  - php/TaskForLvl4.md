@@ -16,25 +16,13 @@ $courses = [
     ["name" => "Database Systems", "level" => "Intermediate", "hours" => 24]
 ];
 
-function getCourseType($hours) {
-    if ($hours < 20) {
-        return "Short";
-    } elseif ($hours <= 28) {
-        return "Standard";
-    } else {
-        return "Intensive";
-    }
-}
+
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Courses Overview</title>
-</head>
+
+
+<html>
 <body>
-    <h2>Courses List</h2>
-    <table border="1" cellpadding="8" cellspacing="0">
+    <table>
         <tr>
             <th>Course Name</th>
             <th>Level</th>

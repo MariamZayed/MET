@@ -27,14 +27,12 @@ $courses = [
             <th>Course Name</th>
             <th>Level</th>
             <th>Hours</th>
-            <th>Type</th>
         </tr>
         <?php foreach ($courses as $course): ?>
             <tr>
                 <td><?php echo $course["name"]; ?></td>
                 <td><?php echo $course["level"]; ?></td>
                 <td><?php echo $course["hours"]; ?> hrs</td>
-                <td><?php echo getCourseType($course["hours"]); ?></td>
             </tr>
         <?php endforeach; ?>
     </table>
